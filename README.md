@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large E_A = \frac{1}{1 + 10^{(R_B - R_A)/400}}
+\large \text{Fo} = \frac{\alpha t}{L^2}
 $$
 
-Arpad Elo - **Elo Expected Score** (1960)
+Joseph Fourier - **Fourier Number** (1822)
 > [!NOTE]
-> Calculates the expected probability of player A winning against player B based on their respective ratings, widely used in chess and video games. [Read more](https://en.wikipedia.org/wiki/Elo_rating_system)
+> A dimensionless number that characterizes transient heat conduction. [Read more](https://en.wikipedia.org/wiki/Fourier_number)
 <!-- EQUATION_END -->
 
 <br>
