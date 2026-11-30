@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \text{Fo} = \frac{\alpha t}{L^2}
+\large \Omega_m + \Omega_\Lambda + \Omega_k = 1
 $$
 
-Joseph Fourier - **Fourier Number** (1822)
+Alexander Friedmann - **The Final Equation of the Universe (Friedmann)** (1922)
 > [!NOTE]
-> A dimensionless number that characterizes transient heat conduction. [Read more](https://en.wikipedia.org/wiki/Fourier_number)
+> Determines the ultimate fate of the universe: Big Freeze, Big Crunch, or Big Rip. [Read more](https://en.wikipedia.org/wiki/Friedmann_equations)
 <!-- EQUATION_END -->
 
 <br>
