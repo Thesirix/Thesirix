@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \Omega_m + \Omega_\Lambda + \Omega_k = 1
+\large \text{Bi} = \frac{h L_c}{k}
 $$
 
-Alexander Friedmann - **The Final Equation of the Universe (Friedmann)** (1922)
+Jean-Baptiste Biot - **Biot Number** (1804)
 > [!NOTE]
-> Determines the ultimate fate of the universe: Big Freeze, Big Crunch, or Big Rip. [Read more](https://en.wikipedia.org/wiki/Friedmann_equations)
+> A dimensionless quantity used in heat transfer calculations representing the ratio of the heat transfer resistances inside of and at the surface of a body. [Read more](https://en.wikipedia.org/wiki/Biot_number)
 <!-- EQUATION_END -->
 
 <br>
