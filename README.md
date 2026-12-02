@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \text{Bi} = \frac{h L_c}{k}
+\large \hat{H} \psi = E \psi
 $$
 
-Jean-Baptiste Biot - **Biot Number** (1804)
+Erwin Schrödinger - **Schrödinger Equation (Time-Independent)** (1926)
 > [!NOTE]
-> A dimensionless quantity used in heat transfer calculations representing the ratio of the heat transfer resistances inside of and at the surface of a body. [Read more](https://en.wikipedia.org/wiki/Biot_number)
+> The eigenvalue equation for the Hamiltonian operator, used to find stationary states of a quantum system. [Read more](https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation)
 <!-- EQUATION_END -->
 
 <br>
