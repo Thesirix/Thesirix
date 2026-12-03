@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \hat{H} \psi = E \psi
+\large \nabla^2 \varphi = f
 $$
 
-Erwin Schrödinger - **Schrödinger Equation (Time-Independent)** (1926)
+Siméon Denis Poisson - **Poisson's Equation** (1813)
 > [!NOTE]
-> The eigenvalue equation for the Hamiltonian operator, used to find stationary states of a quantum system. [Read more](https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation)
+> A broad-utility partial differential equation used in electrostatics, mechanical engineering and theoretical physics. [Read more](https://en.wikipedia.org/wiki/Poisson%27s_equation)
 <!-- EQUATION_END -->
 
 <br>
