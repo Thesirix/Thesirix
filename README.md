@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \nabla^2 \varphi = f
+\large \forall i, \; u_i(s_i^*, s_{-i}^*) \ge u_i(s_i, s_{-i}^*)
 $$
 
-Siméon Denis Poisson - **Poisson's Equation** (1813)
+John Forbes Nash Jr. - **Nash Equilibrium** (1950)
 > [!NOTE]
-> A broad-utility partial differential equation used in electrostatics, mechanical engineering and theoretical physics. [Read more](https://en.wikipedia.org/wiki/Poisson%27s_equation)
+> A concept within game theory where the optimal outcome of a game is one where no player has an incentive to deviate from their chosen strategy after considering an opponent's choice. [Read more](https://en.wikipedia.org/wiki/Nash_equilibrium)
 <!-- EQUATION_END -->
 
 <br>
