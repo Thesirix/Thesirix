@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large m = \frac{Q M}{F z}
+\large \iint_M K dA + \oint_{\partial M} k_g ds = 2\pi \chi(M)
 $$
 
-Michael Faraday - **Faraday's Laws of Electrolysis** (1834)
+Carl Friedrich Gauss & Pierre Ossian Bonnet - **Gauss-Bonnet Theorem** (1848)
 > [!NOTE]
-> Relates the mass of a substance altered at an electrode to the quantity of electric charge passed through the electrolyte. [Read more](https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis)
+> Connects the geometry of surfaces to their topology. [Read more](https://en.wikipedia.org/wiki/Gauss%E2%80%93Bonnet_theorem)
 <!-- EQUATION_END -->
 
 <br>
