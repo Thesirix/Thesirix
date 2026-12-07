@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \iint_M K dA + \oint_{\partial M} k_g ds = 2\pi \chi(M)
+\large \mathbf{v}_d = \mu \mathbf{E}
 $$
 
-Carl Friedrich Gauss & Pierre Ossian Bonnet - **Gauss-Bonnet Theorem** (1848)
+Paul Drude - **Drift Velocity** (1900)
 > [!NOTE]
-> Connects the geometry of surfaces to their topology. [Read more](https://en.wikipedia.org/wiki/Gauss%E2%80%93Bonnet_theorem)
+> The average velocity attained by charged particles, such as electrons, in a material due to an electric field. [Read more](https://en.wikipedia.org/wiki/Drift_velocity)
 <!-- EQUATION_END -->
 
 <br>
