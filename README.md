@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \mathbf{v}_d = \mu \mathbf{E}
+\large \Delta \bar{z} = \text{Cov}(v_i, z_i) + E_v(\Delta z_i)
 $$
 
-Paul Drude - **Drift Velocity** (1900)
+George R. Price - **Price Equation** (1970)
 > [!NOTE]
-> The average velocity attained by charged particles, such as electrons, in a material due to an electric field. [Read more](https://en.wikipedia.org/wiki/Drift_velocity)
+> A covariance equation that describes the process of evolution, widely used in evolutionary biology. [Read more](https://en.wikipedia.org/wiki/Price_equation)
 <!-- EQUATION_END -->
 
 <br>
