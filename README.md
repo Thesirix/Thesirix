@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \Delta \bar{z} = \text{Cov}(v_i, z_i) + E_v(\Delta z_i)
+\large N = N_0 \cdot 2^{t/2}
 $$
 
-George R. Price - **Price Equation** (1970)
+Gordon Moore - **Moore's Law** (1965)
 > [!NOTE]
-> A covariance equation that describes the process of evolution, widely used in evolutionary biology. [Read more](https://en.wikipedia.org/wiki/Price_equation)
+> An observation that the number of transistors in a dense integrated circuit doubles about every two years. [Read more](https://en.wikipedia.org/wiki/Moore%27s_law)
 <!-- EQUATION_END -->
 
 <br>
