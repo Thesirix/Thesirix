@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large N = N_0 \cdot 2^{t/2}
+\large \lambda_c = \frac{h}{m_e c}
 $$
 
-Gordon Moore - **Moore's Law** (1965)
+Arthur Compton - **Compton Wavelength** (1923)
 > [!NOTE]
-> An observation that the number of transistors in a dense integrated circuit doubles about every two years. [Read more](https://en.wikipedia.org/wiki/Moore%27s_law)
+> A quantum mechanical property of a particle, representing the wavelength of a photon whose energy is the same as the rest-mass energy of that particle. [Read more](https://en.wikipedia.org/wiki/Compton_wavelength)
 <!-- EQUATION_END -->
 
 <br>
