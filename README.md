@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large S = \frac{k c^3 A}{4 G \hbar}
+\large R = e^{-\frac{t}{S}}
 $$
 
-Stephen Hawking - **The Bekenstein-Hawking Entropy (Full Form)** (1974)
+Hermann Ebbinghaus - **Ebbinghaus Forgetting Curve** (1885)
 > [!NOTE]
-> The complete version of the entropy of a black hole, linking thermodynamics, gravity, and quantum mechanics. [Read more](https://en.wikipedia.org/wiki/Black_hole_thermodynamics)
+> Hypothesizes the decline of memory retention in time. It shows how information is lost over time when there is no attempt to retain it. [Read more](https://en.wikipedia.org/wiki/Forgetting_curve)
 <!-- EQUATION_END -->
 
 <br>
