@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large R = e^{-\frac{t}{S}}
+\large \text{Ro} = \frac{U}{L f}
 $$
 
-Hermann Ebbinghaus - **Ebbinghaus Forgetting Curve** (1885)
+Carl-Gustaf Rossby - **Rossby Number** (1932)
 > [!NOTE]
-> Hypothesizes the decline of memory retention in time. It shows how information is lost over time when there is no attempt to retain it. [Read more](https://en.wikipedia.org/wiki/Forgetting_curve)
+> A dimensionless number used in fluid mechanics to describe fluid flow with respect to the Coriolis effect. [Read more](https://en.wikipedia.org/wiki/Rossby_number)
 <!-- EQUATION_END -->
 
 <br>
