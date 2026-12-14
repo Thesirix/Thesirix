@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \text{Ro} = \frac{U}{L f}
+\large V(\phi) = \mu^2 |\phi|^2 + \lambda |\phi|^4
 $$
 
-Carl-Gustaf Rossby - **Rossby Number** (1932)
+Peter Higgs - **Higgs Potential** (1964)
 > [!NOTE]
-> A dimensionless number used in fluid mechanics to describe fluid flow with respect to the Coriolis effect. [Read more](https://en.wikipedia.org/wiki/Rossby_number)
+> The scalar potential of the Higgs field, responsible for spontaneous symmetry breaking and giving mass to elementary particles. [Read more](https://en.wikipedia.org/wiki/Higgs_mechanism)
 <!-- EQUATION_END -->
 
 <br>
