@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large V(\phi) = \mu^2 |\phi|^2 + \lambda |\phi|^4
+\large \forall i, \; u_i(s_i^*, s_{-i}^*) \ge u_i(s_i, s_{-i}^*)
 $$
 
-Peter Higgs - **Higgs Potential** (1964)
+John Forbes Nash Jr. - **Nash Equilibrium** (1950)
 > [!NOTE]
-> The scalar potential of the Higgs field, responsible for spontaneous symmetry breaking and giving mass to elementary particles. [Read more](https://en.wikipedia.org/wiki/Higgs_mechanism)
+> A concept within game theory where the optimal outcome of a game is one where no player has an incentive to deviate from their chosen strategy after considering an opponent's choice. [Read more](https://en.wikipedia.org/wiki/Nash_equilibrium)
 <!-- EQUATION_END -->
 
 <br>
