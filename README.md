@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \forall i, \; u_i(s_i^*, s_{-i}^*) \ge u_i(s_i, s_{-i}^*)
+\large R = Y - C
 $$
 
-John Forbes Nash Jr. - **Nash Equilibrium** (1950)
+David Ricardo - **The Law of Rent** (1809)
 > [!NOTE]
-> A concept within game theory where the optimal outcome of a game is one where no player has an incentive to deviate from their chosen strategy after considering an opponent's choice. [Read more](https://en.wikipedia.org/wiki/Nash_equilibrium)
+> States that the rent of a land site is equal to the economic advantage obtained by using the site in its most productive use. [Read more](https://en.wikipedia.org/wiki/Law_of_rent)
 <!-- EQUATION_END -->
 
 <br>
