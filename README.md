@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} + \sin u = 0
+\large \nabla^2 \varphi = f
 $$
 
-Edmond Bour - **Sine-Gordon Equation** (1862)
+Siméon Denis Poisson - **Poisson's Equation** (1813)
 > [!NOTE]
-> A non-linear hyperbolic partial differential equation exhibiting soliton solutions, prominent in differential geometry and relativistic field theory. [Read more](https://en.wikipedia.org/wiki/Sine-Gordon_equation)
+> A broad-utility partial differential equation used in electrostatics, mechanical engineering and theoretical physics. [Read more](https://en.wikipedia.org/wiki/Poisson%27s_equation)
 <!-- EQUATION_END -->
 
 <br>
