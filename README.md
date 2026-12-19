@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \nabla^2 \varphi = f
+\large \text{ind}(D) = \int_M \text{ch}(V) \text{Td}(M)
 $$
 
-Siméon Denis Poisson - **Poisson's Equation** (1813)
+Michael Atiyah & Isadore Singer - **Atiyah-Singer Index Theorem** (1963)
 > [!NOTE]
-> A broad-utility partial differential equation used in electrostatics, mechanical engineering and theoretical physics. [Read more](https://en.wikipedia.org/wiki/Poisson%27s_equation)
+> A massive achievement in differential geometry bridging topology and analysis, calculating the analytical index of an elliptic differential operator. [Read more](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem)
 <!-- EQUATION_END -->
 
 <br>
