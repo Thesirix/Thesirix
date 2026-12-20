@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \text{ind}(D) = \int_M \text{ch}(V) \text{Td}(M)
+\large l(D) - l(K - D) = \text{deg}(D) + 1 - g
 $$
 
-Michael Atiyah & Isadore Singer - **Atiyah-Singer Index Theorem** (1963)
+Bernhard Riemann & Gustav Roch - **Riemann-Roch Theorem** (1865)
 > [!NOTE]
-> A massive achievement in differential geometry bridging topology and analysis, calculating the analytical index of an elliptic differential operator. [Read more](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem)
+> An important theorem in algebraic geometry connecting the complex analysis of a connected compact Riemann surface with its purely topological genus. [Read more](https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem)
 <!-- EQUATION_END -->
 
 <br>
