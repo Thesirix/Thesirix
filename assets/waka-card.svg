@@ -139,7 +139,7 @@
             data-testid="lang-progress"
             x="89.2335"
             y="0"
-            width="74.214"
+            width="74.26050000000001"
             height="8"
             fill="#083fa1"
           />
@@ -147,9 +147,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="163.4475"
+            x="163.49400000000003"
             y="0"
-            width="64.58850000000001"
+            width="64.542"
             height="8"
             fill="#00B4AB"
           />
@@ -157,7 +157,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="228.036"
+            x="228.03600000000003"
             y="0"
             width="40.0365"
             height="8"
@@ -167,7 +167,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="268.0725"
+            x="268.07250000000005"
             y="0"
             width="39.71099999999999"
             height="8"
@@ -177,7 +177,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="307.7835"
+            x="307.78350000000006"
             y="0"
             width="35.897999999999996"
             height="8"
@@ -598,14 +598,14 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 182 hrs 2 mins
+        Python - 182 hrs 5 mins
       </text>
     </g>
   
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 151 hrs 27 mins
+        Markdown - 151 hrs 32 mins
       </text>
     </g>
   
