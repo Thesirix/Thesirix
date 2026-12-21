@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large l(D) - l(K - D) = \text{deg}(D) + 1 - g
+\large \frac{D \boldsymbol{\omega}}{Dt} = (\boldsymbol{\omega} \cdot \nabla) \mathbf{u}
 $$
 
-Bernhard Riemann & Gustav Roch - **Riemann-Roch Theorem** (1865)
+Hermann von Helmholtz - **Vorticity Equation (Inviscid Barotropic Flow)** (1858)
 > [!NOTE]
-> An important theorem in algebraic geometry connecting the complex analysis of a connected compact Riemann surface with its purely topological genus. [Read more](https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem)
+> Describes the evolution of the vorticity of a fluid particle as it moves. [Read more](https://en.wikipedia.org/wiki/Vorticity_equation)
 <!-- EQUATION_END -->
 
 <br>
