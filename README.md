@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \frac{D \boldsymbol{\omega}}{Dt} = (\boldsymbol{\omega} \cdot \nabla) \mathbf{u}
+\large 2 n d \cos(\theta_2) = m \lambda
 $$
 
-Hermann von Helmholtz - **Vorticity Equation (Inviscid Barotropic Flow)** (1858)
+Thomas Young - **Thin Film Interference (Constructive)** (1801)
 > [!NOTE]
-> Describes the evolution of the vorticity of a fluid particle as it moves. [Read more](https://en.wikipedia.org/wiki/Vorticity_equation)
+> Determines the condition for constructive interference of light waves reflecting off the upper and lower boundaries of a thin film. [Read more](https://en.wikipedia.org/wiki/Thin-film_interference)
 <!-- EQUATION_END -->
 
 <br>
