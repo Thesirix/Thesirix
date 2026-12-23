@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large 2 n d \cos(\theta_2) = m \lambda
+\large l(D) - l(K - D) = \text{deg}(D) + 1 - g
 $$
 
-Thomas Young - **Thin Film Interference (Constructive)** (1801)
+Bernhard Riemann & Gustav Roch - **Riemann-Roch Theorem** (1865)
 > [!NOTE]
-> Determines the condition for constructive interference of light waves reflecting off the upper and lower boundaries of a thin film. [Read more](https://en.wikipedia.org/wiki/Thin-film_interference)
+> An important theorem in algebraic geometry connecting the complex analysis of a connected compact Riemann surface with its purely topological genus. [Read more](https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem)
 <!-- EQUATION_END -->
 
 <br>
