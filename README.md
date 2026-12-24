@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large l(D) - l(K - D) = \text{deg}(D) + 1 - g
+\large N = R_* \cdot f_p \cdot n_e \cdot f_l \cdot f_i \cdot f_c \cdot L
 $$
 
-Bernhard Riemann & Gustav Roch - **Riemann-Roch Theorem** (1865)
+Frank Drake - **Drake Equation** (1961)
 > [!NOTE]
-> An important theorem in algebraic geometry connecting the complex analysis of a connected compact Riemann surface with its purely topological genus. [Read more](https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem)
+> A probabilistic argument used to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way. [Read more](https://en.wikipedia.org/wiki/Drake_equation)
 <!-- EQUATION_END -->
 
 <br>
