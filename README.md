@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large N = R_* \cdot f_p \cdot n_e \cdot f_l \cdot f_i \cdot f_c \cdot L
+\large Q = I_3 + \frac{1}{2}(B + S)
 $$
 
-Frank Drake - **Drake Equation** (1961)
+Murray Gell-Mann & Kazuhiko Nishijima - **Gell-Mann-Nishijima Formula** (1956)
 > [!NOTE]
-> A probabilistic argument used to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way. [Read more](https://en.wikipedia.org/wiki/Drake_equation)
+> Relates the baryon number, strangeness, and isospin of hadrons to their electric charge. [Read more](https://en.wikipedia.org/wiki/Gell-Mann%E2%80%93Nishijima_formula)
 <!-- EQUATION_END -->
 
 <br>
