@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large Q = I_3 + \frac{1}{2}(B + S)
+\large \cos \theta_W = \frac{M_W}{M_Z}
 $$
 
-Murray Gell-Mann & Kazuhiko Nishijima - **Gell-Mann-Nishijima Formula** (1956)
+Steven Weinberg - **Weinberg Angle (Weak Mixing Angle)** (1967)
 > [!NOTE]
-> Relates the baryon number, strangeness, and isospin of hadrons to their electric charge. [Read more](https://en.wikipedia.org/wiki/Gell-Mann%E2%80%93Nishijima_formula)
+> A parameter in the Weinberg-Salam theory of the electroweak interaction, linking the masses of the W and Z bosons. [Read more](https://en.wikipedia.org/wiki/Weak_mixing_angle)
 <!-- EQUATION_END -->
 
 <br>
