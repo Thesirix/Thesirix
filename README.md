@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \cos \theta_W = \frac{M_W}{M_Z}
+\large F_c = \frac{\pi^2 \hbar c}{240 a^4} A
 $$
 
-Steven Weinberg - **Weinberg Angle (Weak Mixing Angle)** (1967)
+Hendrik Casimir - **Casimir Effect Force** (1948)
 > [!NOTE]
-> A parameter in the Weinberg-Salam theory of the electroweak interaction, linking the masses of the W and Z bosons. [Read more](https://en.wikipedia.org/wiki/Weak_mixing_angle)
+> Calculates the attractive force between two uncharged conducting plates in a vacuum, caused by quantum vacuum fluctuations. [Read more](https://en.wikipedia.org/wiki/Casimir_effect)
 <!-- EQUATION_END -->
 
 <br>
