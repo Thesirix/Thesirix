@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large F_c = \frac{\pi^2 \hbar c}{240 a^4} A
+\large f(k;s,N) = \frac{1/k^s}{\sum_{n=1}^N (1/n^s)}
 $$
 
-Hendrik Casimir - **Casimir Effect Force** (1948)
+George Kingsley Zipf - **Zipf's Law** (1935)
 > [!NOTE]
-> Calculates the attractive force between two uncharged conducting plates in a vacuum, caused by quantum vacuum fluctuations. [Read more](https://en.wikipedia.org/wiki/Casimir_effect)
+> An empirical law formulated using mathematical statistics that refers to the fact that many types of data studied in the physical and social sciences can be approximated with a Zipfian distribution. [Read more](https://en.wikipedia.org/wiki/Zipf%27s_law)
 <!-- EQUATION_END -->
 
 <br>
