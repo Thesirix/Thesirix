@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large f(k;s,N) = \frac{1/k^s}{\sum_{n=1}^N (1/n^s)}
+\large A(x', x) = \min\left(1, \frac{P(x') g(x|x')}{P(x) g(x'|x)}\right)
 $$
 
-George Kingsley Zipf - **Zipf's Law** (1935)
+Nicholas Metropolis & W.K. Hastings - **Metropolis-Hastings Acceptance** (1953)
 > [!NOTE]
-> An empirical law formulated using mathematical statistics that refers to the fact that many types of data studied in the physical and social sciences can be approximated with a Zipfian distribution. [Read more](https://en.wikipedia.org/wiki/Zipf%27s_law)
+> The acceptance probability in a Markov chain Monte Carlo method for obtaining a sequence of random samples from a probability distribution. [Read more](https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm)
 <!-- EQUATION_END -->
 
 <br>
