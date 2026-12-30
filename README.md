@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large A(x', x) = \min\left(1, \frac{P(x') g(x|x')}{P(x) g(x'|x)}\right)
+\large F_D = \frac{1}{2} \rho v^2 C_D A
 $$
 
-Nicholas Metropolis & W.K. Hastings - **Metropolis-Hastings Acceptance** (1953)
+Lord Rayleigh - **Drag Equation** (1877)
 > [!NOTE]
-> The acceptance probability in a Markov chain Monte Carlo method for obtaining a sequence of random samples from a probability distribution. [Read more](https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm)
+> Calculates the force of drag experienced by an object moving through a fluid. [Read more](https://en.wikipedia.org/wiki/Drag_equation)
 <!-- EQUATION_END -->
 
 <br>
