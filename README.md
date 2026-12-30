@@ -208,11 +208,11 @@ Do you have a technical challenge or an app idea? Let's talk.
 <h2 align="center">⚡ Recent Activity</h2>
 
 <!-- ACTIVITY_START -->
-1. 🔨 Pushed [`3c59768`](https://github.com/Thesirix/StreakMaster/commit/3c59768fbd204fc7f86b43cd66ddfc5c23a6cfbd) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _20h ago_
-2. 🔨 Pushed [`0cc03e7`](https://github.com/Thesirix/StreakMaster/commit/0cc03e74cc253c7be717885aa7f3b130f229ee0a) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _2d ago_
-3. 🔨 Pushed [`7b64ff6`](https://github.com/Thesirix/StreakMaster/commit/7b64ff6d6df957b177dca3bc7a16308a2913d0f4) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _3d ago_
-4. 🔨 Pushed [`69bd538`](https://github.com/Thesirix/StreakMaster/commit/69bd5382200fc355a7113c89f9e9d9a8eee86085) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _4d ago_
-5. 🔨 Pushed [`d548662`](https://github.com/Thesirix/StreakMaster/commit/d5486627b756a5f7c77a772492621b103cbb2165) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _6d ago_
+1. 🔨 Pushed [`3c59768`](https://github.com/Thesirix/StreakMaster/commit/3c59768fbd204fc7f86b43cd66ddfc5c23a6cfbd) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _1d ago_
+2. 🔨 Pushed [`0cc03e7`](https://github.com/Thesirix/StreakMaster/commit/0cc03e74cc253c7be717885aa7f3b130f229ee0a) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _3d ago_
+3. 🔨 Pushed [`7b64ff6`](https://github.com/Thesirix/StreakMaster/commit/7b64ff6d6df957b177dca3bc7a16308a2913d0f4) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _4d ago_
+4. 🔨 Pushed [`69bd538`](https://github.com/Thesirix/StreakMaster/commit/69bd5382200fc355a7113c89f9e9d9a8eee86085) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _5d ago_
+5. 🔨 Pushed [`d548662`](https://github.com/Thesirix/StreakMaster/commit/d5486627b756a5f7c77a772492621b103cbb2165) to [Thesirix/StreakMaster](https://github.com/Thesirix/StreakMaster) on `main` - _7d ago_
 <!-- ACTIVITY_END -->
 
 
