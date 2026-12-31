@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large F_D = \frac{1}{2} \rho v^2 C_D A
+\large \cos \theta^* = f_1 \cos \theta_1 + f_2 \cos \theta_2
 $$
 
-Lord Rayleigh - **Drag Equation** (1877)
+A.B.D. Cassie & S. Baxter - **Cassie-Baxter Equation** (1944)
 > [!NOTE]
-> Calculates the force of drag experienced by an object moving through a fluid. [Read more](https://en.wikipedia.org/wiki/Drag_equation)
+> Explains the 'lotus effect' or superhydrophobicity, where water drops roll off a surface because air is trapped under them. [Read more](https://en.wikipedia.org/wiki/Wetting#Cassie%E2%80%93Baxter_model)
 <!-- EQUATION_END -->
 
 <br>
