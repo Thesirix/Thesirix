@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large \cos \theta^* = f_1 \cos \theta_1 + f_2 \cos \theta_2
+\large G = 1 - 2\int_0^1 L(X) dX
 $$
 
-A.B.D. Cassie & S. Baxter - **Cassie-Baxter Equation** (1944)
+Corrado Gini - **Gini Coefficient** (1912)
 > [!NOTE]
-> Explains the 'lotus effect' or superhydrophobicity, where water drops roll off a surface because air is trapped under them. [Read more](https://en.wikipedia.org/wiki/Wetting#Cassie%E2%80%93Baxter_model)
+> A measure of statistical dispersion intended to represent the income inequality or wealth inequality within a nation or any other group of people. [Read more](https://en.wikipedia.org/wiki/Gini_coefficient)
 <!-- EQUATION_END -->
 
 <br>
