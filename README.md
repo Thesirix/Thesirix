@@ -232,12 +232,12 @@ Do you have a technical challenge or an app idea? Let's talk.
 
 <!-- EQUATION_START -->
 $$
-\large G = 1 - 2\int_0^1 L(X) dX
+\large S_{BH} = \frac{k_B A}{4 \ell_P^2}
 $$
 
-Corrado Gini - **Gini Coefficient** (1912)
+Jacob Bekenstein & Stephen Hawking - **Bekenstein-Hawking Entropy** (1973)
 > [!NOTE]
-> A measure of statistical dispersion intended to represent the income inequality or wealth inequality within a nation or any other group of people. [Read more](https://en.wikipedia.org/wiki/Gini_coefficient)
+> The amount of entropy that must be assigned to a black hole in order for it to comply with the laws of thermodynamics. [Read more](https://en.wikipedia.org/wiki/Black_hole_thermodynamics)
 <!-- EQUATION_END -->
 
 <br>
